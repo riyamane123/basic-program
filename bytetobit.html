@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>byte to bit</h1>
+    <label>Bytes</label>
+    <input type="number" id="byte">
+
+    <button onclick="convert()">convert</button>
+    <h3 id="out"></h3>
+
+
+    <script>
+        function convert() {
+            let byte = parseInt(document.getElementById("byte").value);
+
+
+            let bit = byte * 8;
+            console.log("bit")
+            document.getElementById("out").innerHTML = "Bits = " + bit;
+        };
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>area of square</h1>
+    <label> side :</label>
+    <input type="number" id="side">
+    <br><br>
+
+    <button onclick="calculate()">calculate</button>
+    <h3 id="out"></h3>
+    <script>
+        function calculate() {
+            let side = parseFloat(document.getElementById("side").value);
+            let area = side * side;
+            document.getElementById("out").innerHTML = "area = " + area;
+        }
+    </script>
+</body>
+
+</html>
